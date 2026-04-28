@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<h2>Add Ticket</h2>
+<h2 th:if="${name}" th:text="${name}"></h2>
+
+<form action="/addTicket" method="post">
+    Place: <input type="text" name="place"><br><br>
+    Date: <input type="text" name="date"><br><br>
+    <button type="submit">Add Tickets</button>
+</form>
+
+</body>
+</html>
